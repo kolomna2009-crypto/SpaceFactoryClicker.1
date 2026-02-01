@@ -1,0 +1,16 @@
+﻿  main.cpp
+  AutoGenerator.cpp
+  ClickUpgrade.cpp
+  Game.cpp
+  Player.cpp
+C:\Users\user\source\repos\SpaceFactoryClicker\Player.cpp(13,18): warning C4566: символ, представленный универсальным именем символа "\u26A1", невозможно представить в текущей кодовой странице (1251)
+C:\Users\user\source\repos\SpaceFactoryClicker\Player.cpp(24,18): warning C4566: символ, представленный универсальным именем символа "\U0001F4E6", невозможно представить в текущей кодовой странице (1251)
+C:\Users\user\source\repos\SpaceFactoryClicker\Player.cpp(25,18): warning C4566: символ, представленный универсальным именем символа "\u26A1", невозможно представить в текущей кодовой странице (1251)
+C:\Users\user\source\repos\SpaceFactoryClicker\Player.cpp(26,18): warning C4566: символ, представленный универсальным именем символа "\U0001F504", невозможно представить в текущей кодовой странице (1251)
+C:\Users\user\source\repos\SpaceFactoryClicker\Player.cpp(28,22): warning C4566: символ, представленный универсальным именем символа "\U0001F6D2", невозможно представить в текущей кодовой странице (1251)
+  Shop.cpp
+C:\Users\user\source\repos\SpaceFactoryClicker\Shop.cpp(61,22): warning C4566: символ, представленный универсальным именем символа "\u2705", невозможно представить в текущей кодовой странице (1251)
+C:\Users\user\source\repos\SpaceFactoryClicker\Shop.cpp(65,22): warning C4566: символ, представленный универсальным именем символа "\u274C", невозможно представить в текущей кодовой странице (1251)
+  Upgrade.cpp
+  Создание кода...
+  SpaceFactoryClicker.vcxproj -> C:\Users\user\source\repos\SpaceFactoryClicker\x64\Debug\SpaceFactoryClicker.exe
